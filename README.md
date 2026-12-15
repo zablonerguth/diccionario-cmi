@@ -1,0 +1,2 @@
+# diccionario-cmi
+DICCIONARIO DE AFECCIONES
