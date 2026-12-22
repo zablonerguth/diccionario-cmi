@@ -1,6 +1,678 @@
 {
-  "version": 1,
-  "actualizado": "2026-12-15",
-  "afecciones": [],
-  "tradiciones": []
+ "version": 1,
+ "actualizado": "2026-12-21",
+ "afecciones": [
+  {
+   "n": "Acné",
+   "a": [
+    "acne",
+    "granos",
+    "espinillas",
+    "barros",
+    "puntos negros",
+    "acné juvenil",
+    "acné adulto"
+   ],
+   "f": "Me cuesta mostrarme tal como soy y sentir que con eso basta.",
+   "c": "Mi cara es lo primero que los demás ven de mí, y ahí puede asomar la distancia entre cómo soy y cómo creo que debería verme. La lectura simbólica habla de una identidad que todavía se está acomodando: quiero que me vean y, al mismo tiempo, temo lo que van a encontrar. También puede haber prisa o enojo que no digo y que termina saliendo por otro lado. El acné tiene causas propias, como las hormonas y la grasa de la piel, y un dermatólogo puede tratarlo; esta lectura solo acompaña.",
+   "p": [
+    "¿Qué parte de mí escondo por miedo a que no guste?",
+    "¿De quién es la mirada con la que me juzgo frente al espejo?",
+    "¿Qué cambio de mi vida me está pidiendo que me presente de otra manera?"
+   ],
+   "x": [
+    "Puedo mirarme un minuto al espejo y nombrar algo que sí me gusta de mí.",
+    "Puedo notar cuándo me comparo y hacer una pausa antes de creerlo.",
+    "Puedo decir con calma una molestia pequeña el mismo día en que aparece."
+   ]
+  },
+  {
+   "n": "Aftas / úlceras en la boca",
+   "a": [
+    "afta",
+    "aftas",
+    "fuegos en la boca",
+    "llagas en la boca",
+    "úlceras bucales",
+    "ulceras bucales"
+   ],
+   "f": "Tengo algo en la punta de la lengua y me duele callarlo.",
+   "c": "La boca recibe lo que me nutre y deja salir lo que pienso. Una llaga ahí puede hablarme de algo que me afectó y que guardé con la boca cerrada: una verdad que choca con la imagen que quiero cuidar, o un ambiente tenso ante el que no supe responder. Lo que callo no desaparece, se vuelve sensible al menor roce. Si una llaga dura más de dos semanas, crece o regresa seguido, necesita la revisión de un médico o un dentista.",
+   "p": [
+    "¿Qué verdad estoy cuidando de no decir, y a quién protejo con mi silencio?",
+    "¿Qué ambiente me irrita aunque yo diga que no pasa nada?",
+    "¿Qué decisión reciente me dejó mal sabor de boca?"
+   ],
+   "x": [
+    "Puedo escribir la frase que me guardé, tal como me saldría.",
+    "Puedo elegir a una persona de confianza y contarle solo una parte.",
+    "Puedo comer despacio y notar qué tensión llevo a la mesa."
+   ]
+  },
+  {
+   "n": "Anemia",
+   "a": [
+    "anemia por falta de hierro",
+    "hierro bajo",
+    "hemoglobina baja",
+    "anemia ferropénica",
+    "anemia ferropenica"
+   ],
+   "f": "Vivo en voz baja para no ocupar demasiado lugar.",
+   "c": "La sangre lleva a todo el cuerpo lo que hace falta para vivir. Cuando se empobrece, la lectura simbólica mira cuánto permiso me doy de estar, de disfrutar y de pedir. Puede haber una costumbre antigua de no molestar, o un «sí, pero…» que apaga cada gusto antes de vivirlo. La anemia siempre tiene una causa que hay que buscar con análisis de sangre y con un médico; esta reflexión va al lado de ese estudio.",
+   "p": [
+    "¿En qué lugar de mi vida me hago menos para no incomodar?",
+    "¿Qué me daba alegría y dejé de hacer sin darme cuenta?",
+    "¿Qué «sí, pero…» repito cuando algo bueno se me acerca?"
+   ],
+   "x": [
+    "Puedo apartar un rato de la semana para algo que me gusta, sin justificarlo.",
+    "Puedo pedir una cosa concreta que necesito y dejar que me la den.",
+    "Puedo anotar cada noche un momento en que sentí ganas de vivir el día."
+   ]
+  },
+  {
+   "n": "Cataratas",
+   "a": [
+    "catarata",
+    "vista nublada",
+    "nube en el ojo",
+    "operación de cataratas",
+    "operacion de cataratas"
+   ],
+   "f": "Me cuesta mirar hacia adelante y encontrar algo que me ilusione.",
+   "c": "El cristalino deja pasar la luz con la que veo el mundo. Cuando se opaca, la lectura simbólica pregunta por lo que preferiría no ver: una situación que tengo enfrente y no me gusta, o un futuro que imagino oscuro. El velo suaviza lo que duele, y también tapa lo bueno que sigue ahí. Las cataratas suelen llegar con la edad y las atiende un oftalmólogo; mirar mi historia no reemplaza esa atención.",
+   "p": [
+    "¿Qué tengo enfrente y hago como que no veo?",
+    "¿Cómo me imagino los próximos años, y de dónde saqué esa imagen?",
+    "¿Qué me haría ilusión ver con claridad otra vez?"
+   ],
+   "x": [
+    "Puedo escribir un plan pequeño para el próximo mes que me dé gusto esperar.",
+    "Puedo pedirle a alguien que me cuente cómo ve una situación que a mí me cuesta mirar.",
+    "Puedo salir a la luz de la mañana y nombrar tres cosas bonitas que encuentre."
+   ]
+  },
+  {
+   "n": "Endometriosis",
+   "a": [
+    "endometriosis profunda",
+    "endometrioma",
+    "reglas muy dolorosas por endometriosis"
+   ],
+   "f": "Busco un lugar donde sentirme en casa, dentro y fuera de mí.",
+   "c": "Un tejido propio del útero crece en un sitio que no es el suyo, y esa imagen abre la pregunta por mi casa: dónde me siento a salvo y dónde siento que no quepo. Las fuentes la relacionan con dudas sobre la maternidad, inseguridad y decepciones guardadas; puede que algo de eso me toque o que no, y ninguna de esas dudas es una falta. El dolor es real, nadie lo provoca con lo que piensa, y merece un ginecólogo que lo escuche y lo atienda.",
+   "p": [
+    "¿Dónde me siento en casa de verdad, y dónde solo estoy de paso?",
+    "¿Qué me han dicho sobre la maternidad que no coincide con lo que yo siento?",
+    "¿Qué decepción sigo cargando sin haberla contado?"
+   ],
+   "x": [
+    "Puedo preparar un rincón de mi casa que sea solo mío.",
+    "Puedo anotar mis dolores y sus fechas para llevarlos a mi consulta.",
+    "Puedo decirle a alguien cercano qué ayuda me sirve en los días difíciles."
+   ]
+  },
+  {
+   "n": "Epilepsia",
+   "a": [
+    "crisis epiléptica",
+    "crisis epilepticas",
+    "crisis epilépticas",
+    "convulsiones",
+    "ataques epilépticos",
+    "ataques epilepticos"
+   ],
+   "f": "Llevo tanta tensión guardada que a veces siento que me rebasa.",
+   "c": "El cerebro se comunica con impulsos, y en una crisis llegan demasiados al mismo tiempo. La lectura simbólica ve ahí una vida que se siente en lucha: miedo, separación o dureza hacia mí que se acumulan sin una salida tranquila. Esto no explica por qué ocurren las crisis ni las evita: la epilepsia es neurológica, lleva tratamiento y ese tratamiento no se suspende por cuenta propia. Una crisis que pasa de cinco minutos, o varias seguidas, es una emergencia.",
+   "p": [
+    "¿En qué parte de mi vida siento que siempre estoy a la defensiva?",
+    "¿Qué tan duro es el trato que me doy cuando algo sale mal?",
+    "¿Con quién puedo soltar la tensión sin tener que explicarla?"
+   ],
+   "x": [
+    "Puedo cuidar mis horas de sueño como una forma de cuidarme a mí.",
+    "Puedo enseñarle a mi gente cercana qué hacer si tengo una crisis.",
+    "Puedo buscar cada día un momento de calma sin ruido ni pantallas."
+   ]
+  },
+  {
+   "n": "Esguince / torcedura",
+   "a": [
+    "esguince",
+    "esguinces",
+    "torcedura",
+    "torceduras",
+    "me torcí el tobillo",
+    "esguince de tobillo"
+   ],
+   "f": "Voy hacia un lado mientras algo en mí jala hacia el otro.",
+   "c": "Las articulaciones me dejan girar y cambiar de rumbo. Una torcedura puede hacerme mirar el paso que estaba dando: si iba con prisa, con enojo o hacia un lugar al que no quería ir. A veces sigo por obligación un camino que por dentro ya no me convence, y el cuerpo aprovecha el tropiezo para pedir una pausa. Si no puedo apoyar, hay mucha hinchazón o se deformó la zona, un médico debe descartar una fractura.",
+   "p": [
+    "¿Hacia dónde iba cuando me lastimé, y quería llegar ahí?",
+    "¿Qué hago por compromiso y ya me pesa?",
+    "¿Qué dirección me da miedo cambiar?"
+   ],
+   "x": [
+    "Puedo usar los días de reposo para revisar qué camino quiero seguir.",
+    "Puedo decir que no a un compromiso que acepté sin ganas.",
+    "Puedo volver a moverme poco a poco, al ritmo que me indique quien me atiende."
+   ]
+  },
+  {
+   "n": "Infertilidad / esterilidad",
+   "a": [
+    "infertilidad",
+    "esterilidad",
+    "no puedo tener hijos",
+    "problemas de fertilidad",
+    "dificultad para embarazarme"
+   ],
+   "f": "Quiero dar vida y también necesito escuchar lo que ese deseo mueve en mí.",
+   "c": "Desear un hijo y no lograrlo duele, y ese dolor no es culpa mía ni de nadie. La lectura simbólica solo invita a mirar qué convive con el deseo: el miedo a la responsabilidad, la presión de la familia o recuerdos de mi propia infancia que no quisiera repetir. Reconocer esas voces no cambia un diagnóstico, pero puede aligerar el camino. Las causas pueden estar en cualquiera de las dos personas y las estudia un especialista en fertilidad.",
+   "p": [
+    "¿Cuánto de este deseo es mío y cuánto es lo que otros esperan de mí?",
+    "¿Qué me da miedo repetir de la forma en que me criaron?",
+    "¿De qué otras maneras estoy dando vida hoy?"
+   ],
+   "x": [
+    "Puedo hablar con mi pareja, o con quien me acompaña, de cómo me siento y no solo de resultados.",
+    "Puedo poner un límite amable a las preguntas que me lastiman.",
+    "Puedo buscar apoyo emocional mientras sigo mis estudios médicos."
+   ]
+  },
+  {
+   "n": "Estreñimiento",
+   "a": [
+    "estrenimiento",
+    "estreñido",
+    "estreñida",
+    "no puedo ir al baño",
+    "evacuo poco",
+    "intestino perezoso"
+   ],
+   "f": "Me cuesta soltar porque no sé qué va a venir después.",
+   "c": "El intestino termina de aprovechar lo que me sirvió y deja ir lo demás. Cuando se detiene, puedo preguntarme qué más estoy reteniendo: una idea vieja, un recuerdo, un rencor o el control de cómo deben salir las cosas. Muchas veces guardar da seguridad, sobre todo si alguna vez me faltó algo. También cuentan el agua, la fibra, el movimiento y algunos medicamentos; un cambio repentino, sangre o dolor fuerte se consultan con un médico.",
+   "p": [
+    "¿Qué guardo por miedo a que me haga falta?",
+    "¿Qué pasaría si dejo que algo salga de una forma distinta a la que planeé?",
+    "¿A quién no he terminado de perdonar?"
+   ],
+   "x": [
+    "Puedo regalar o tirar algo que ya no uso y notar qué siento.",
+    "Puedo darme tiempo sin prisa por las mañanas.",
+    "Puedo soltar por un día el control de una tarea pequeña."
+   ]
+  },
+  {
+   "n": "Rinitis alérgica / fiebre del heno",
+   "a": [
+    "rinitis",
+    "rinitis alergica",
+    "rinitis alérgica",
+    "fiebre del heno",
+    "alergia al polen",
+    "alergia estacional",
+    "alergias de temporada"
+   ],
+   "f": "Algo del ambiente me pone en guardia aunque ya no haya peligro.",
+   "c": "En una alergia mis defensas responden con toda su fuerza ante algo que no me ataca. La lectura simbólica se pregunta con qué quedó ligado ese aviso: una época del año, una persona o una escena que mi memoria todavía trata como amenaza. Los ojos que lloran y la nariz tapada pueden parecerse a una emoción que no tuvo su momento. La alergia se diagnostica y se controla con un médico; si cuesta respirar, la atención es inmediata.",
+   "p": [
+    "¿Qué viví en esta misma época, en otro año, que todavía me mueve?",
+    "¿Qué o quién me irrita y no lo digo?",
+    "¿De qué me sigo defendiendo aunque ya pasó?"
+   ],
+   "x": [
+    "Puedo anotar cuándo empiezan mis molestias y qué estaba viviendo.",
+    "Puedo permitirme llorar algo que se quedó pendiente.",
+    "Puedo recordarme, respirando con calma, que hoy es otro momento."
+   ]
+  },
+  {
+   "n": "Flebitis / inflamación de las venas",
+   "a": [
+    "flebitis",
+    "tromboflebitis",
+    "vena inflamada",
+    "venas inflamadas"
+   ],
+   "f": "Siento que algo o alguien me quita las ganas de avanzar.",
+   "c": "Las venas llevan la sangre de regreso, y muchas veces lo hacen cuesta arriba. Cuando una se inflama, la lectura simbólica habla de un esfuerzo que cansa y molesta: sostener el ánimo de otros, cargar lo que no me toca o culpar a alguien de que mi vida se detuvo. La alegría de caminar hacia lo mío queda atorada en ese enojo. Una pierna hinchada, roja, caliente o con dolor puede ser un coágulo y necesita atención médica el mismo día; con falta de aire o dolor en el pecho, es una emergencia.",
+   "p": [
+    "¿El ánimo de quién estoy cargando?",
+    "¿A quién culpo de lo que no he podido hacer?",
+    "¿Hacia dónde caminaría si nadie dependiera de mí por un día?"
+   ],
+   "x": [
+    "Puedo devolver una responsabilidad que no me corresponde.",
+    "Puedo decir qué me enoja sin buscar un culpable.",
+    "Puedo elegir un paso pequeño hacia algo que sea solo mío."
+   ]
+  },
+  {
+   "n": "Glaucoma",
+   "a": [
+    "presion en los ojos",
+    "presión en los ojos",
+    "presion ocular alta",
+    "presión ocular alta",
+    "tensión ocular"
+   ],
+   "f": "Guardo heridas viejas que siguen haciendo presión.",
+   "c": "Dentro del ojo hay un líquido que necesita entrar y salir para mantener el equilibrio. La lectura simbólica compara esa presión con un llanto contenido durante mucho tiempo: rencores antiguos, perdones pendientes o cansancio de haber visto demasiado. La mirada se va cerrando hacia un solo punto y lo de alrededor se pierde. El glaucoma puede quitar la vista sin avisar, así que la revisión y el tratamiento con el oftalmólogo no se dejan; dolor fuerte de ojo con visión borrosa es una urgencia.",
+   "p": [
+    "¿Qué no lloré cuando pasó?",
+    "¿Qué herida vieja sigue decidiendo cómo miro a la gente?",
+    "¿Qué me estoy perdiendo por mirar siempre hacia el mismo punto?"
+   ],
+   "x": [
+    "Puedo darme permiso de llorar sin explicarlo.",
+    "Puedo escribirle una carta, que no voy a enviar, a quien me lastimó.",
+    "Puedo apuntar mis citas de la vista como algo que no se mueve."
+   ]
+  },
+  {
+   "n": "Gota / ácido úrico alto",
+   "a": [
+    "gota",
+    "acido urico",
+    "ácido úrico",
+    "acido urico alto",
+    "ataque de gota"
+   ],
+   "f": "Me impaciento cuando la vida no va a mi ritmo.",
+   "c": "En la gota se acumula algo que el cuerpo tendría que haber dejado salir, y el resultado es una articulación que no admite ni el roce. Las fuentes lo ligan con la impaciencia, el enojo y la necesidad de tener el mando. Puedo mirar cuánto me cuesta doblarme ante otra opinión y qué molestias junto hasta que cualquier cosa me hace saltar. El ácido úrico se mide, tiene que ver con los riñones, la herencia y la alimentación, y se trata con un médico.",
+   "p": [
+    "¿En qué situación necesito tener siempre la última palabra?",
+    "¿Qué enojos pequeños he ido juntando?",
+    "¿Qué temo que pase si dejo que otra persona dirija?"
+   ],
+   "x": [
+    "Puedo dejar que alguien haga algo a su manera sin corregirlo.",
+    "Puedo esperar unas respiraciones antes de contestar con enojo.",
+    "Puedo decir una molestia cuando todavía es pequeña."
+   ]
+  },
+  {
+   "n": "Halitosis / mal aliento",
+   "a": [
+    "halitosis",
+    "mal aliento",
+    "aliento fuerte",
+    "boca con mal olor"
+   ],
+   "f": "Hay pensamientos viejos que necesito airear.",
+   "c": "Con el aliento sale lo que estaba adentro. La lectura simbólica pregunta qué ideas se quedaron encerradas: un enojo que repaso, un juicio sobre alguien o una postura que sostengo aunque mi vida ya cambió. Hablarlo a tiempo lo mueve; callarlo lo vuelve pesado. Casi siempre hay una causa en los dientes, las encías, la garganta o la digestión, y el primer paso es una visita al dentista.",
+   "p": [
+    "¿Qué pienso de alguien y nunca lo he hablado de frente?",
+    "¿Qué enojo repaso una y otra vez?",
+    "¿Qué idea mía ya se quedó vieja?"
+   ],
+   "x": [
+    "Puedo hablar con la persona en vez de hablar de ella.",
+    "Puedo escribir el enojo que repaso y cerrar la hoja.",
+    "Puedo cambiar de opinión en algo pequeño y decirlo en voz alta."
+   ]
+  },
+  {
+   "n": "Hepatitis",
+   "a": [
+    "hepatitis a",
+    "hepatitis b",
+    "hepatitis c",
+    "higado inflamado",
+    "hígado inflamado",
+    "inflamación del hígado"
+   ],
+   "f": "Hay algo en mi vida que me está cayendo como veneno.",
+   "c": "El hígado separa lo que nutre de lo que daña. La lectura simbólica pregunta qué me resulta tóxico hoy: una relación, una noticia, un ambiente o un enojo que conservo desde hace tiempo. También mira la resistencia a un cambio que ya empezó. La hepatitis puede venir de un virus, del alcohol, de medicamentos o de otras causas; hacen falta análisis, seguimiento médico y cuidar a quienes conviven conmigo. Tenerla no habla mal de nadie.",
+   "p": [
+    "¿Qué ambiente me deja sin fuerzas cada vez que salgo de él?",
+    "¿Qué enojo conservo como si me protegiera?",
+    "¿A qué cambio me sigo resistiendo?"
+   ],
+   "x": [
+    "Puedo tomar distancia, por unos días, de una situación que me intoxica.",
+    "Puedo poner en palabras mi enojo con alguien de confianza.",
+    "Puedo preguntarle a mi médico todo lo que me preocupa, sin pena."
+   ]
+  },
+  {
+   "n": "Presión baja / hipotensión",
+   "a": [
+    "hipotension",
+    "hipotensión",
+    "presion baja",
+    "presión baja",
+    "tension baja",
+    "tensión baja",
+    "se me baja la presión"
+   ],
+   "f": "A veces siento que no tiene caso hacer el esfuerzo.",
+   "c": "La presión es el empuje con el que la sangre recorre el cuerpo. Cuando ese empuje es poco, la lectura simbólica mira el desánimo: la sensación de que nada va a cambiar, o las ganas de retirarme cuando se acerca un conflicto. Puede venir de lejos, de una época en la que me faltó sentir cariño y respaldo. Hay personas sanas con la presión baja; si hay mareos, desmayos o empezó de repente, lo revisa un médico.",
+   "p": [
+    "¿Qué dejé de intentar porque di por hecho que no iba a servir?",
+    "¿De qué conflicto me retiro antes de que empiece?",
+    "¿Quién me respalda hoy, y se lo dejo hacer?"
+   ],
+   "x": [
+    "Puedo terminar hoy una sola cosa pequeña y reconocerla.",
+    "Puedo quedarme un momento más en una conversación que suelo evitar.",
+    "Puedo levantarme despacio y empezar el día sin carreras."
+   ]
+  },
+  {
+   "n": "Disfunción eréctil / impotencia",
+   "a": [
+    "disfuncion erectil",
+    "disfunción eréctil",
+    "impotencia",
+    "impotencia sexual",
+    "problemas de erección",
+    "problemas de ereccion"
+   ],
+   "f": "Me exijo tanto que me cuesta entregarme.",
+   "c": "El encuentro íntimo pide soltar el control, y eso es difícil cuando lo vivo como un examen. La lectura simbólica habla de tensión, culpa, miedo a no cumplir o heridas de una relación anterior que siguen presentes. A veces el cansancio y las responsabilidades llegan conmigo a la cama. También puede ser una señal temprana de problemas del corazón, de la circulación, de azúcar alta o un efecto de algún medicamento: vale la pena consultarlo con un médico, sin vergüenza.",
+   "p": [
+    "¿Qué siento que tengo que demostrar en la intimidad?",
+    "¿Qué de una relación pasada sigue en mi cama?",
+    "¿Con qué preocupación llego al final del día?"
+   ],
+   "x": [
+    "Puedo hablar con mi pareja de lo que siento, fuera del momento íntimo.",
+    "Puedo buscar cercanía y caricias sin ninguna meta.",
+    "Puedo pedir una consulta médica y contar lo que pasa tal como es."
+   ]
+  },
+  {
+   "n": "Insomnio",
+   "a": [
+    "no puedo dormir",
+    "duermo mal",
+    "falta de sueño",
+    "problemas para dormir",
+    "desvelo",
+    "me despierto en la noche"
+   ],
+   "f": "Siento que si me duermo, algo se me va a salir de las manos.",
+   "c": "Dormir es confiar: por unas horas dejo de vigilar. Cuando no lo logro, la lectura simbólica mira qué sigue de guardia dentro de mí: una culpa, una preocupación que repaso o una pérdida de la que no me he podido despedir. La mente se mantiene ocupada para no soltar el control. Si el insomnio dura semanas, afecta mis días o viene con tristeza profunda, un profesional de la salud puede ayudarme; hay tratamientos que sí funcionan.",
+   "p": [
+    "¿Qué siento que tengo que cuidar mientras los demás duermen?",
+    "¿Qué culpa se me aparece cuando se apaga la luz?",
+    "¿De quién o de qué me falta despedirme?"
+   ],
+   "x": [
+    "Puedo escribir mis pendientes antes de acostarme y dejarlos en el papel.",
+    "Puedo bajar las luces y las pantallas un rato antes de dormir.",
+    "Puedo decirme cada noche que por hoy ya hice suficiente."
+   ]
+  },
+  {
+   "n": "Laringitis / pérdida de la voz",
+   "a": [
+    "laringitis",
+    "afonia",
+    "afonía",
+    "ronquera",
+    "me quedé sin voz",
+    "perdí la voz"
+   ],
+   "f": "Quiero decir lo que pienso y me gana el miedo a que se burlen.",
+   "c": "La laringe es el lugar donde el aire se vuelve voz. Si se inflama, la lectura simbólica me pregunta qué quise decir y frené: un desacuerdo con alguien que tiene autoridad, una petición o un enojo tan fuerte que preferí callarlo. El silencio evita el momento incómodo, y la garganta se queda con el esfuerzo. Suele venir de un virus o de forzar la voz; si la ronquera pasa de tres semanas o cuesta respirar o tragar, la revisa un médico.",
+   "p": [
+    "¿Frente a quién se me va la voz?",
+    "¿Qué quiero pedir y no me atrevo?",
+    "¿Cuándo aprendí que era mejor quedarme en silencio?"
+   ],
+   "x": [
+    "Puedo ensayar a solas la frase que necesito decir.",
+    "Puedo empezar por un desacuerdo pequeño con alguien que me escucha.",
+    "Puedo darle a mi voz el descanso que me está pidiendo."
+   ]
+  },
+  {
+   "n": "Miopía",
+   "a": [
+    "miopia",
+    "no veo de lejos",
+    "vista corta"
+   ],
+   "f": "Lo que está cerca lo manejo; lo que viene me inquieta.",
+   "c": "Con la miopía veo bien lo que tengo a la mano y lo lejano se vuelve borroso. La lectura simbólica lo compara con la forma de vivir el tiempo: resuelvo el día a día, pero el futuro me parece más grande y amenazante de lo que es. Puede haber una experiencia temprana que me enseñó a no alejarme de lo seguro. La miopía depende de la forma del ojo y de la herencia, y se corrige con un especialista de la vista.",
+   "p": [
+    "¿Qué me imagino que va a pasar cuando pienso en el futuro?",
+    "¿Qué aprendí en mi infancia sobre lo desconocido?",
+    "¿Qué plan pospongo porque no lo veo claro?"
+   ],
+   "x": [
+    "Puedo escribir cómo me gustaría vivir dentro de un año, con detalles sencillos.",
+    "Puedo dar un primer paso aunque no vea todo el camino.",
+    "Puedo levantar la vista varias veces al día y mirar a lo lejos."
+   ]
+  },
+  {
+   "n": "Orzuelo / perrilla",
+   "a": [
+    "orzuelo",
+    "orzuelos",
+    "perrilla",
+    "perrillas",
+    "grano en el párpado",
+    "grano en el parpado"
+   ],
+   "f": "Vi algo que no me gustó y todavía me arde.",
+   "c": "El párpado protege al ojo y decide cuándo cerrar. Un orzuelo puede hacerme pensar en algo que presencié y me molestó: una conducta que me pareció fea, una diferencia con alguien cercano o una situación que no salió como yo quería. Lo que me irrita no siempre es el hecho, a veces es que el otro no lo vea como yo. Suele curarse solo y sin apretarlo; si la hinchazón crece, hay fiebre o cambia la vista, se consulta a un médico.",
+   "p": [
+    "¿Qué vi hace poco que me sigue molestando?",
+    "¿A quién miro con enojo últimamente?",
+    "¿Qué me cuesta aceptar de cómo ve las cosas otra persona?"
+   ],
+   "x": [
+    "Puedo contar lo que vi y cómo me hizo sentir, sin acusar.",
+    "Puedo buscar en esa persona algo que sí aprecio.",
+    "Puedo descansar los ojos un momento antes de volver a opinar."
+   ]
+  },
+  {
+   "n": "Otitis / infección de oído",
+   "a": [
+    "otitis",
+    "otitis media",
+    "infeccion de oido",
+    "infección de oído",
+    "dolor de oido",
+    "dolor de oído"
+   ],
+   "f": "Escuché algo que me dolió, o sigo esperando oír algo que no llega.",
+   "c": "El oído no tiene párpados: recibe todo. La lectura simbólica mira dos dolores, el de lo que oí y no quería oír, como los pleitos en casa, y el de lo que me hizo falta oír, un reconocimiento o un «te quiero». En la infancia es común que nadie pregunte cómo cayeron esas palabras. Una otitis puede necesitar tratamiento; con fiebre, dolor fuerte, líquido que sale o menos audición, la revisa un médico.",
+   "p": [
+    "¿Qué palabras siguen sonando en mí?",
+    "¿Qué me hubiera gustado escuchar y de quién?",
+    "¿Qué discusión ajena me tocó oír de cerca?"
+   ],
+   "x": [
+    "Puedo decirme en voz alta lo que me hizo falta escuchar.",
+    "Puedo pedir que bajen el tono, o salir de una discusión que no es mía.",
+    "Puedo regalarme un rato de silencio al día."
+   ]
+  },
+  {
+   "n": "Psoriasis",
+   "a": [
+    "psoriasis en placas",
+    "soriasis",
+    "psoriasis en el cuero cabelludo"
+   ],
+   "f": "Necesito que me abracen y, al mismo tiempo, me protejo del contacto.",
+   "c": "La piel es mi frontera con los demás: por ahí me tocan y ahí empiezo yo. En la psoriasis se engruesa, y la lectura simbólica ve una protección levantada sobre una sensibilidad muy grande. Puede haber dos dolores juntos, una separación que me marcó y un contacto o un trato que me lastimó. Así quiero cercanía y también distancia. La psoriasis tiene un origen inmunológico, no se contagia y la trata un dermatólogo; si duelen las articulaciones, conviene decírselo.",
+   "p": [
+    "¿De quién me separé, o me separaron, y todavía me hace falta?",
+    "¿Qué contacto o qué trato me puso a la defensiva?",
+    "¿A quién le permito ver mi lado más sensible?"
+   ],
+   "x": [
+    "Puedo pedir un abrazo cuando lo necesito.",
+    "Puedo cuidar mi piel cada día como un gesto de cariño.",
+    "Puedo contarle a alguien de confianza qué me lastima, antes de alejarme."
+   ]
+  },
+  {
+   "n": "Quistes",
+   "a": [
+    "quiste",
+    "quiste sebáceo",
+    "quiste sebaceo",
+    "ganglión",
+    "quiste de grasa"
+   ],
+   "f": "Le doy vueltas a una vieja herida y no la dejo ir.",
+   "c": "Un quiste es una bolsita que encierra algo y lo aparta. Esa imagen me lleva a una ofensa o un dolor que envolví para seguir adelante y que vuelvo a repasar, como una película conocida. Guardarlo me ayudó en su momento; repetirlo lo mantiene vivo. La mayoría de los quistes son benignos, pero todo bulto nuevo, que crece, duele o cambia lo debe revisar un médico.",
+   "p": [
+    "¿Qué escena del pasado repito más en mi mente?",
+    "¿Qué gano y qué pierdo cada vez que la vuelvo a contar?",
+    "¿Qué le hace falta a esa historia para poder cerrarse?"
+   ],
+   "x": [
+    "Puedo escribir la historia completa una vez y ponerle un final.",
+    "Puedo notar cuándo empieza la película y volver a lo que tengo enfrente.",
+    "Puedo hablarlo con un terapeuta si todavía duele mucho."
+   ]
+  },
+  {
+   "n": "Pérdida de audición / sordera",
+   "a": [
+    "sordera",
+    "perdida de audicion",
+    "pérdida de audición",
+    "perdida auditiva",
+    "pérdida auditiva",
+    "hipoacusia",
+    "oigo mal",
+    "no escucho bien"
+   ],
+   "f": "A veces prefiero no escuchar para que no me lastimen.",
+   "c": "Escuchar me une a los demás, y también me expone a lo que dicen. La lectura simbólica pregunta si en algún momento necesité cerrar esa puerta: por críticas, por órdenes o por sentir rechazo. La distancia da descanso, aunque con el tiempo puede dejarme fuera de lo que sí quiero oír. La pérdida de audición tiene causas físicas y se mide con un especialista; si llega de golpe, es una urgencia y cada hora cuenta.",
+   "p": [
+    "¿Qué me cansé de escuchar?",
+    "¿De qué voz me alejé, y cuál extraño?",
+    "¿Qué me dice mi voz interior cuando hay silencio?"
+   ],
+   "x": [
+    "Puedo pedir que me hablen de frente y más despacio.",
+    "Puedo escuchar a una persona querida sin preparar mi respuesta.",
+    "Puedo revisar mi audición y aceptar la ayuda que me sirva."
+   ]
+  },
+  {
+   "n": "Tortícolis / cuello rígido",
+   "a": [
+    "torticolis",
+    "tortícolis",
+    "cuello rigido",
+    "cuello rígido",
+    "cuello torcido",
+    "dolor de cuello"
+   ],
+   "f": "Hay un lado de esta situación que no quiero voltear a ver.",
+   "c": "El cuello me permite girar y ver lo que hay alrededor. Cuando se traba, la lectura simbólica me pregunta qué estoy evitando mirar, o entre qué dos opciones quedé: una parte de mí quiere voltear y otra se lo prohíbe. También puede ser terquedad, la mía, cuando alguien me ofrece otra forma de verlo. Suele ceder en pocos días; con fiebre, un golpe, hormigueo o dolor que baja al brazo, se consulta a un médico.",
+   "p": [
+    "¿Qué lado de esta situación no quiero ver?",
+    "¿Entre qué dos caminos me quedé sin elegir?",
+    "¿Qué consejo rechacé demasiado rápido?"
+   ],
+   "x": [
+    "Puedo pedirle a alguien que me cuente el otro lado de la historia.",
+    "Puedo escribir las dos opciones y lo que siento con cada una.",
+    "Puedo mover el cuello con suavidad, sin forzarlo."
+   ]
+  },
+  {
+   "n": "Tos",
+   "a": [
+    "tos seca",
+    "tos con flemas",
+    "tos persistente",
+    "tos nerviosa"
+   ],
+   "f": "Hay algo que me irrita y quiero que me escuchen.",
+   "c": "Toser es empujar hacia afuera lo que estorba. La lectura simbólica escucha ahí una protesta: una persona, una regla o un ambiente que me invade y ante el que me callo por educación. Puede ser también una forma de decir «aquí estoy» cuando siento que nadie me hace caso. La tos casi siempre tiene una causa en las vías respiratorias; si dura más de tres semanas, o hay sangre, fiebre o falta de aire, la revisa un médico.",
+   "p": [
+    "¿Qué o quién me está invadiendo el espacio?",
+    "¿Qué diría si no me preocupara quedar bien?",
+    "¿Con quién necesito que me escuche de verdad?"
+   ],
+   "x": [
+    "Puedo pedir atención con palabras claras.",
+    "Puedo poner un límite pequeño en mi espacio.",
+    "Puedo salir a respirar aire limpio cuando un ambiente me pesa."
+   ]
+  },
+  {
+   "n": "Urticaria / ronchas",
+   "a": [
+    "urticaria",
+    "ronchas",
+    "ronchas en la piel",
+    "urticaria crónica",
+    "urticaria cronica"
+   ],
+   "f": "Me preocupa tanto que me rechacen que algo pequeño se me hace enorme.",
+   "c": "La piel reacciona de golpe, como si algo la hubiera tocado sin permiso. La lectura simbólica habla de un contacto que no deseo, de una separación que me dolió o de miedos pequeños que crecen en silencio. A veces hago lo que otros esperan para que me quieran, y la irritación aparece en otro lado. Puede venir de un alimento, un medicamento o una infección; si se hinchan los labios o la garganta, o cuesta respirar, es una emergencia.",
+   "p": [
+    "¿Qué contacto o qué compromiso acepto sin quererlo?",
+    "¿Qué miedo pequeño ha crecido porque no lo cuento?",
+    "¿Qué hago solo para que no me rechacen?"
+   ],
+   "x": [
+    "Puedo contarle a alguien ese miedo y ver qué tamaño tiene afuera.",
+    "Puedo decir que no a una cosa esta semana.",
+    "Puedo anotar qué comí, qué tomé y qué viví antes de cada brote."
+   ]
+  },
+  {
+   "n": "Vaginitis / infección vaginal",
+   "a": [
+    "vaginitis",
+    "infeccion vaginal",
+    "infección vaginal",
+    "candidiasis vaginal",
+    "flujo vaginal",
+    "comezón vaginal",
+    "comezon vaginal"
+   ],
+   "f": "Necesito que se respete mi espacio más íntimo.",
+   "c": "Es una zona de encuentro y también de límites. La lectura simbólica mira el enojo que no se ha dicho a la pareja, una culpa aprendida sobre el placer o un «sí» que en realidad era un «no». Nada de esto señala una falta: abre la pregunta de cómo me siento en mi intimidad. La causa suele ser un hongo, una bacteria o un cambio hormonal, se identifica con una revisión médica y tiene tratamiento. Si alguien me obliga o me lastima, merezco ayuda.",
+   "p": [
+    "¿Qué me molesta en mi intimidad y no he dicho?",
+    "¿Qué me enseñaron sobre el placer que ya no quiero cargar?",
+    "¿Cuándo dije que sí queriendo decir que no?"
+   ],
+   "x": [
+    "Puedo decirle a mi pareja lo que quiero y lo que no quiero.",
+    "Puedo tratar mi cuerpo con la misma delicadeza que pido.",
+    "Puedo ir a mi revisión y preguntar sin vergüenza."
+   ]
+  },
+  {
+   "n": "Vitíligo",
+   "a": [
+    "vitiligo",
+    "manchas blancas en la piel",
+    "despigmentación de la piel"
+   ],
+   "f": "Busco mi lugar entre los míos sin tener que borrarme.",
+   "c": "El color de la piel cambia por zonas, y ese cambio queda a la vista de todos. La lectura simbólica se detiene en la pertenencia: la sensación de no caber en el grupo, la falta de una mirada que necesitaba o la carga de limpiar algo de mi familia que no hice yo. Puede existir el deseo de pasar sin que me noten y, a la vez, de que por fin me vean. El vitíligo tiene que ver con las defensas del cuerpo, no se contagia y lo atiende un dermatólogo.",
+   "p": [
+    "¿En qué grupo siento que no termino de caber?",
+    "¿Qué mirada me hizo falta?",
+    "¿Qué asunto de mi familia cargo sin que me toque?"
+   ],
+   "x": [
+    "Puedo acercarme a la gente con la que me siento en casa.",
+    "Puedo mostrarme tal como estoy ante una persona que me quiere.",
+    "Puedo proteger mi piel del sol y cuidarla con cariño."
+   ]
+  }
+ ],
+ "tradiciones": []
 }
