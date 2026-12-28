@@ -20,3 +20,8 @@ FORMA DE `fichas.json`
 - `afecciones`: lista de fichas, cada una con `n` (nombre), `a` (alias de búsqueda), `f` (frase), `c` (conflicto),
   `p` (preguntas) y `x` (lo que puede ayudar), la misma forma del diccionario que ya viaja en la App.
 - `tradiciones`: lista de fichas de país. Su forma la fija la fábrica (FORMULAS 1.12-OCTIES) el día que entre la primera.
+- `z` (opcional) en una ficha: su zona del cuerpo.
+
+EL TOPE: la App descarta el archivo entero si pasa de 100 KB, y las Apps ya entregadas llevan ese tope fijo. Por eso va una
+ficha por línea, sin espacios de más. Antes de agregar, se mide; si no cabe, salen las fichas más antiguas que toda App que
+lee este catálogo ya trae.
