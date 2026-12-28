@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-27",
  "afecciones": [
   {
    "n": "Acné",
@@ -672,6 +672,775 @@
     "Puedo mostrarme tal como estoy ante una persona que me quiere.",
     "Puedo proteger mi piel del sol y cuidarla con cariño."
    ]
+  },
+  {
+   "n": "Caries / dientes picados",
+   "a": [
+    "caries",
+    "diente picado",
+    "muela picada",
+    "dolor de muela",
+    "dolor de muelas",
+    "dolor de dientes"
+   ],
+   "f": "Me cuesta decidir, y mientras tanto algo se desgasta.",
+   "c": "La caries es un hoyito que se forma en el diente cuando las bacterias y el azúcar van gastando el esmalte. Con los dientes muerdo y con ellos empiezo a hacer mío lo que como. La lectura simbólica los relaciona con decidir y con defender lo que quiero: pregunta qué decisión llevo tiempo aplazando o dónde me trago las ganas de responder. La caries no se cura sola; la atiende el dentista, y a tiempo es más sencillo.",
+   "p": [
+    "¿Qué decisión llevo meses masticando?",
+    "¿A quién me gustaría contestarle y no lo hago?",
+    "¿Qué quiero lograr y no me atrevo a morder?"
+   ],
+   "x": [
+    "Puedo elegir una decisión pequeña y tomarla hoy.",
+    "Puedo escribir lo que respondería si no tuviera miedo.",
+    "Puedo hacer mi cita con el dentista y cepillarme sin prisa esta noche."
+   ],
+   "z": "cara"
+  },
+  {
+   "n": "Encías inflamadas / gingivitis",
+   "a": [
+    "gingivitis",
+    "periodontitis",
+    "piorrea",
+    "encias",
+    "encías",
+    "encias inflamadas",
+    "sangrado de encias",
+    "sangrado de encías",
+    "me sangran las encias"
+   ],
+   "f": "Dudo de lo que ya decidí y no digo lo que pienso.",
+   "c": "En la gingivitis las encías se ponen rojas, se hinchan y sangran, casi siempre por la placa que se queda entre los dientes. Las encías sostienen a los dientes, como la confianza sostiene mis decisiones. La lectura simbólica mira las palabras que no dije y la duda que vuelve después de decidir, a veces por miedo a lo que otra persona resuelva por mí. Si no se atiende puede aflojar los dientes: un dentista la revisa y la limpia.",
+   "p": [
+    "¿Qué decisión mía vuelvo a poner en duda?",
+    "¿Qué palabras se me quedaron en la boca?",
+    "¿Quién decide hoy por mí en algo que me toca?"
+   ],
+   "x": [
+    "Puedo sostener una decisión una semana antes de cambiarla.",
+    "Puedo decir una de esas palabras con calma.",
+    "Puedo limpiar entre mis dientes cada noche y pedir una limpieza dental."
+   ],
+   "z": "cara"
+  },
+  {
+   "n": "Presión alta / hipertensión",
+   "a": [
+    "hipertension",
+    "hipertensión",
+    "presion alta",
+    "presión alta",
+    "hipertension arterial",
+    "hipertensión arterial",
+    "tension alta",
+    "tensión alta"
+   ],
+   "f": "Guardo desde hace tiempo algo que no he resuelto.",
+   "c": "La presión es la fuerza con que la sangre empuja las paredes de las arterias. Cuando se queda alta, el corazón trabaja de más, muchas veces sin que se sienta nada. La lectura simbólica habla de presión también en la vida: un asunto viejo sin resolver, ganas de actuar que se frenan o falta de reconocimiento en casa. Se controla con un médico, con hábitos y, si hace falta, con medicina que no se suspende por cuenta propia. Con dolor de pecho, falta de aire o debilidad de un lado, hay que ir a urgencias.",
+   "p": [
+    "¿Qué asunto viejo me sigue subiendo la presión?",
+    "¿Dónde tengo ganas de actuar y me freno?",
+    "¿Qué me gustaría que mi familia me reconociera?"
+   ],
+   "x": [
+    "Puedo medirme la presión y anotarla para enseñársela a mi médico.",
+    "Puedo hablar de ese asunto con alguien de confianza.",
+    "Puedo caminar unos minutos cuando sienta que voy a explotar."
+   ],
+   "z": "todo"
+  },
+  {
+   "n": "Asma",
+   "a": [
+    "asma",
+    "bronquios cerrados",
+    "silbido en el pecho",
+    "me silba el pecho",
+    "crisis de asma"
+   ],
+   "f": "Necesito mi propio aire.",
+   "c": "En el asma los bronquios, que son los tubos por donde pasa el aire, se inflaman y se cierran: el pecho silba y falta el aliento. La lectura simbólica pregunta por el ambiente: una casa con pleitos, un cariño que aprieta o un llanto que se quedó guardado. Respirar también es ocupar mi lugar. El asma puede ser seria y necesita médico y su inhalador indicado. Si cuesta hablar por la falta de aire o los labios se ponen morados, es una urgencia.",
+   "p": [
+    "¿En qué lugar o con quién siento que me falta el aire?",
+    "¿Qué cariño me cuida y al mismo tiempo me aprieta?",
+    "¿Qué llanto dejé a medias?"
+   ],
+   "x": [
+    "Puedo buscar cada día un rato a solas, en calma.",
+    "Puedo pedir espacio sin pelear.",
+    "Puedo tener a la mano mi tratamiento y saber usarlo."
+   ],
+   "z": "pecho"
+  },
+  {
+   "n": "Gripe y resfriado",
+   "a": [
+    "gripe",
+    "gripa",
+    "resfriado",
+    "catarro",
+    "influenza",
+    "resfrio",
+    "resfrío",
+    "constipado"
+   ],
+   "f": "Algo me molestó o me cayó como balde de agua fría, y necesito parar.",
+   "c": "La gripe y el resfriado son infecciones por virus: traen moco, estornudos, dolor de cuerpo y, en la gripe, fiebre. El contagio es la causa. La lectura simbólica mira el momento en que llega: un pleito cerca, un trato frío, demasiadas cosas a la vez o un cansancio que no quise escuchar. El cuerpo me manda a la cama, y descansar es parte de la cura. Con fiebre que no cede, dificultad para respirar o si es persona mayor o embarazada, conviene consultar pronto.",
+   "p": [
+    "¿Qué pasó en los días antes de enfermarme?",
+    "¿Quién me trató con frialdad y me dolió?",
+    "¿Qué descanso llevo semanas aplazando?"
+   ],
+   "x": [
+    "Puedo quedarme en casa y dormir sin culpa.",
+    "Puedo cancelar algo que no es urgente.",
+    "Puedo tomar agua, abrigarme y dejar que alguien me cuide."
+   ],
+   "z": "pecho"
+  },
+  {
+   "n": "Dolor de garganta / anginas",
+   "a": [
+    "dolor de garganta",
+    "garganta",
+    "faringitis",
+    "amigdalitis",
+    "anginas",
+    "amigdalas",
+    "amígdalas",
+    "garganta inflamada"
+   ],
+   "f": "Me tragué algo que quería decir.",
+   "c": "La garganta se inflama y arde al tragar, casi siempre por un virus y a veces por una bacteria. Por ahí entra lo que recibo y sale lo que digo. La lectura simbólica pregunta por los dos caminos: qué acepté a la fuerza y qué me callé por miedo o para no molestar. Cuando algo se queda a la mitad, la garganta lo siente. Si hay fiebre alta, placas blancas, dificultad para abrir la boca o dura más de una semana, la revisa un médico.",
+   "p": [
+    "¿Qué me tragué para no tener problemas?",
+    "¿Qué quiero decir y a quién?",
+    "¿Qué acepté sin estar de acuerdo?"
+   ],
+   "x": [
+    "Puedo escribir lo que callé y leerlo en voz alta a solas.",
+    "Puedo decir «necesito pensarlo» antes de aceptar algo.",
+    "Puedo descansar la voz y tomar líquidos tibios."
+   ],
+   "z": "cuello"
+  },
+  {
+   "n": "Sinusitis",
+   "a": [
+    "sinusitis",
+    "senos nasales",
+    "dolor en la frente y la nariz",
+    "nariz tapada con dolor"
+   ],
+   "f": "Hay algo que no me huele bien, o alguien muy cerca que me irrita.",
+   "c": "Los senos nasales son huecos del rostro, junto a la nariz. En la sinusitis se inflaman y se llenan de moco: pesa la cara y duele la frente. La lectura simbólica habla de una molestia con una persona muy cercana, o de presentir que algo no anda bien y no saber cómo decirlo. Muchas veces mejora con descanso y lavados de nariz; si hay fiebre, hinchazón junto a los ojos o pasa de diez días, conviene ir al médico.",
+   "p": [
+    "¿Quién muy cercano me tiene de malas?",
+    "¿Qué situación no me huele bien?",
+    "¿Qué estoy evitando hablar en casa o en el trabajo?"
+   ],
+   "x": [
+    "Puedo decir una molestia pequeña antes de que crezca.",
+    "Puedo separarme un rato de lo que me irrita.",
+    "Puedo respirar aire limpio y despejar mi cuarto."
+   ],
+   "z": "cara"
+  },
+  {
+   "n": "Infección del estómago / gastroenteritis",
+   "a": [
+    "gastroenteritis",
+    "infeccion intestinal",
+    "infección intestinal",
+    "infeccion del estomago",
+    "infección del estómago",
+    "intoxicacion",
+    "intoxicación",
+    "me cayo mal la comida",
+    "empacho",
+    "indigestion",
+    "indigestión"
+   ],
+   "f": "Esto no lo quiero dentro de mí.",
+   "c": "El estómago y los intestinos se irritan por un virus, una bacteria o una comida en mal estado, y el cuerpo lo saca con vómito, diarrea y dolor. La lectura simbólica usa la misma imagen: algo llegó a mi vida que no puedo digerir, una noticia, un trato o una situación que quiero echar fuera. Lo más importante es no deshidratarse. Hay que consultar pronto si hay sangre, fiebre alta, mucha sed, casi no se orina o si es un bebé o una persona mayor.",
+   "p": [
+    "¿Qué me cayó mal en estos días, además de la comida?",
+    "¿Qué situación quisiera sacar de mi vida?",
+    "¿Qué acepté aunque mi cuerpo decía que no?"
+   ],
+   "x": [
+    "Puedo tomar suero en sorbos pequeños y descansar.",
+    "Puedo decir «esto no me hace bien» sobre algo concreto.",
+    "Puedo alejarme unos días de lo que me revuelve."
+   ],
+   "z": "vientre"
+  },
+  {
+   "n": "Agruras / reflujo",
+   "a": [
+    "reflujo",
+    "reflujo gastrico",
+    "reflujo gástrico",
+    "agruras",
+    "acidez",
+    "acidez estomacal",
+    "ardor de estomago",
+    "ardor de estómago",
+    "hernia hiatal",
+    "hernia de hiato"
+   ],
+   "f": "Hay algo que me quema por dentro y vuelve a subir.",
+   "c": "En el reflujo el ácido del estómago se regresa hacia la garganta y arde en el pecho. La lectura simbólica pregunta qué me quema: una injusticia, un disgusto en la familia o un enojo que tragué y que regresa. También puede haber hambre de cariño, que me lleva a dejar entrar de todo. Ayuda cenar ligero y no acostarse enseguida. Si es seguido, cuesta tragar o hay baja de peso, lo revisa un médico. Un dolor fuerte en el pecho puede no ser acidez: se atiende de urgencia.",
+   "p": [
+    "¿Qué me hace arder cada vez que lo recuerdo?",
+    "¿Qué injusticia me sigo tragando?",
+    "¿Qué cariño me hace falta?"
+   ],
+   "x": [
+    "Puedo escribir mi enojo con todas sus letras y después respirar.",
+    "Puedo cenar temprano y sin discusiones en la mesa.",
+    "Puedo pedir un abrazo en vez de esperarlo."
+   ],
+   "z": "vientre"
+  },
+  {
+   "n": "Úlcera de estómago",
+   "a": [
+    "ulcera",
+    "úlcera",
+    "ulcera gastrica",
+    "úlcera gástrica",
+    "ulcera peptica",
+    "úlcera péptica",
+    "ulcera de estomago",
+    "ulcera duodenal"
+   ],
+   "f": "Algo me come por dentro porque siento que no soy suficiente.",
+   "c": "Una úlcera es una herida en la pared del estómago o del intestino. Suele venir de una bacteria o de tomar por mucho tiempo ciertas medicinas para el dolor. La lectura simbólica habla de complacer a todos, tragarme lo que siento y quedarme con la idea de que no valgo lo suficiente. La pregunta que ayuda es sencilla: ¿qué me está comiendo? Tiene tratamiento médico y se cura mejor a tiempo. Vomitar sangre o evacuar negro es una urgencia.",
+   "p": [
+    "¿Qué preocupación me está comiendo por dentro?",
+    "¿A quién complazco a costa mía?",
+    "¿Qué tendría que pasar para sentir que ya soy suficiente?"
+   ],
+   "x": [
+    "Puedo decir que no a una petición esta semana.",
+    "Puedo escribir tres cosas que hago bien.",
+    "Puedo consultar antes de tomar más medicina para el dolor."
+   ],
+   "z": "vientre"
+  },
+  {
+   "n": "Hongos en la piel y en los pies",
+   "a": [
+    "hongos",
+    "hongos en la piel",
+    "hongos en los pies",
+    "pie de atleta",
+    "micosis",
+    "tiña",
+    "hongos en las uñas"
+   ],
+   "f": "Me quedé en algo que ya pasó.",
+   "c": "Los hongos crecen donde hay calor, humedad y poco aire: entre los dedos, en los pliegues o en las uñas. Dan comezón, manchas y piel que se pela. La lectura simbólica toma esa imagen: ideas viejas que se quedaron encerradas, una época que no suelto o ganas de avanzar sin sentir que me aceptan. Lo que se ventila, cambia. Se tratan con cremas o medicina que indica un médico, y ayuda mucho mantener la zona seca.",
+   "p": [
+    "¿Qué idea vieja sigo cargando?",
+    "¿Qué etapa ya terminó y me cuesta dejar?",
+    "¿Hacia dónde quiero caminar y no me animo?"
+   ],
+   "x": [
+    "Puedo ventilar mi cuarto, mis zapatos y también un tema guardado.",
+    "Puedo regalar algo que ya no uso.",
+    "Puedo secar bien mis pies y cambiar de calcetines a diario."
+   ],
+   "z": "piel"
+  },
+  {
+   "n": "Eczema / dermatitis",
+   "a": [
+    "eczema",
+    "eccema",
+    "dermatitis",
+    "dermatitis atopica",
+    "dermatitis atópica",
+    "piel irritada",
+    "piel seca y roja"
+   ],
+   "f": "Extraño el contacto con alguien.",
+   "c": "La piel se pone roja, seca y con mucha comezón, por temporadas. Influyen la herencia, la piel sensible y lo que la irrita, como jabones o ciertas telas. La piel es la que toca y se deja tocar. La lectura simbólica mira las separaciones: alguien que se fue, un abrazo que falta o el miedo a que me dejen, sobre todo si vivo pendiente de lo que otros esperan de mí. No se contagia. Un dermatólogo puede calmar los brotes.",
+   "p": [
+    "¿De quién me separé y todavía lo siento en la piel?",
+    "¿Qué contacto me hace falta?",
+    "¿Qué hago para que no me dejen?"
+   ],
+   "x": [
+    "Puedo pedir un abrazo a alguien de confianza.",
+    "Puedo escribirle a esa persona, aunque no mande la carta.",
+    "Puedo ponerme crema despacio, como un gesto de cariño para mí."
+   ],
+   "z": "piel"
+  },
+  {
+   "n": "Comezón / prurito",
+   "a": [
+    "comezon",
+    "comezón",
+    "picazon",
+    "picazón",
+    "prurito",
+    "me pica todo",
+    "me pica la piel"
+   ],
+   "f": "Tengo ganas de algo y no me doy permiso.",
+   "c": "La comezón es una molestia que pide rascarse. Puede venir de piel seca, una alergia, un piquete, una medicina o un problema interno. La lectura simbólica la une a la impaciencia: un deseo que no cumplo, un remordimiento o ganas de irme de donde estoy. Rascar alivia un momento, pero no resuelve; por eso conviene preguntar qué me pica de verdad. Si es en todo el cuerpo, no deja dormir o dura más de dos semanas, un médico debe buscar la causa.",
+   "p": [
+    "¿Qué ganas tengo que no me permito?",
+    "¿De dónde me quiero ir?",
+    "¿Qué me remuerde y podría reparar?"
+   ],
+   "x": [
+    "Puedo darme un gusto sencillo esta semana.",
+    "Puedo pedir perdón por algo concreto y cerrarlo.",
+    "Puedo bañarme con agua tibia y humectar mi piel."
+   ],
+   "z": "piel"
+  },
+  {
+   "n": "Herpes / fuegos en los labios",
+   "a": [
+    "herpes",
+    "herpes labial",
+    "herpes genital",
+    "herpes simple",
+    "fuegos",
+    "fuego en el labio",
+    "calentura en el labio"
+   ],
+   "f": "Me falta cercanía, o quiero poner distancia y no sé cómo.",
+   "c": "El herpes es un virus que saca ampollitas dolorosas en los labios o en los genitales. Se queda dormido en el cuerpo y puede volver cuando bajan las defensas. Es muy común y no dice nada malo de quien lo tiene. La lectura simbólica pregunta por la cercanía: besos o caricias que faltan, ganas de apartar a alguien o vergüenza por algo íntimo. Se contagia por contacto, sobre todo con ampollas. Un médico puede acortar los brotes; cerca del ojo, hay que ir pronto.",
+   "p": [
+    "¿De quién extraño los besos o la ternura?",
+    "¿A quién quiero poner distancia?",
+    "¿Qué parte de mi intimidad vivo con vergüenza?"
+   ],
+   "x": [
+    "Puedo hablar de lo que necesito con mi pareja, sin reproche.",
+    "Puedo poner un límite con palabras.",
+    "Puedo descansar más cuando siento que viene un brote."
+   ],
+   "z": "piel"
+  },
+  {
+   "n": "Artrosis / desgaste de las articulaciones",
+   "a": [
+    "artrosis",
+    "desgaste",
+    "desgaste de rodilla",
+    "desgaste de cadera",
+    "desgaste de articulaciones",
+    "osteoartritis",
+    "cartilago gastado",
+    "cartílago gastado"
+   ],
+   "f": "Me exijo como si nunca pudiera descansar.",
+   "c": "En la artrosis se gasta el cartílago, el cojincito que evita que un hueso roce con otro. Duele al moverse y mejora con el reposo, sobre todo en rodillas, cadera y manos. Influyen la edad, el peso y el uso. La lectura simbólica pregunta por el otro desgaste: años de cargar, de exigirme y de creer que valgo por lo que hago. Un médico orienta el tratamiento, y el ejercicio suave suele ayudar más que quedarse quieto.",
+   "p": [
+    "¿Qué cargo desde hace años que ya no me toca?",
+    "¿Qué parte de mí siente que vale solo si trabaja?",
+    "¿A quién le puedo pedir que cargue conmigo?"
+   ],
+   "x": [
+    "Puedo soltar una obligación que ya no es mía.",
+    "Puedo moverme todos los días con suavidad.",
+    "Puedo descansar antes de que me duela."
+   ],
+   "z": "huesos"
+  },
+  {
+   "n": "Artritis",
+   "a": [
+    "artritis",
+    "artritis reumatoide",
+    "reuma",
+    "reumatismo",
+    "articulaciones inflamadas",
+    "dolor en las articulaciones"
+   ],
+   "f": "Me endurecí por dentro para que no me lastimen.",
+   "c": "En la artritis las articulaciones se inflaman: se hinchan, se calientan y amanecen tiesas. Hay varios tipos, y en algunos las defensas del cuerpo atacan por error a la articulación. Las articulaciones sirven para doblarse y cambiar de dirección. La lectura simbólica pregunta dónde me volví inflexible, qué crítica repito, hacia mí o hacia otros, y qué resentimiento guardo por no sentir cariño. Es importante el médico: tratarla pronto protege la articulación.",
+   "p": [
+    "¿En qué tema no doy mi brazo a torcer?",
+    "¿Qué crítica me repito todos los días?",
+    "¿Con quién tengo una conversación pendiente?"
+   ],
+   "x": [
+    "Puedo escuchar una opinión distinta sin contestar de inmediato.",
+    "Puedo cambiar una crítica por una petición clara.",
+    "Puedo mover mis manos y mis pies con suavidad al despertar."
+   ],
+   "z": "huesos"
+  },
+  {
+   "n": "Hemorroides / almorranas",
+   "a": [
+    "hemorroides",
+    "almorranas",
+    "hemorroide",
+    "sangrado al evacuar"
+   ],
+   "f": "Me presiono para terminar algo y me cuesta soltar.",
+   "c": "Las hemorroides son venas hinchadas en el ano. Dan ardor, comezón o un poco de sangre, y se asocian con el estreñimiento, el embarazo o pasar muchas horas en una silla. La lectura simbólica habla de presión: plazos que aprietan, una carga que aguanto o un enojo del pasado que no suelto. También pregunta cuál es mi lugar y si estoy a gusto en él. Todo sangrado debe revisarlo un médico, porque puede tener otras causas.",
+   "p": [
+    "¿Qué plazo o deber me tiene bajo presión?",
+    "¿Qué enojo viejo me cuesta soltar?",
+    "¿Dónde siento que no encuentro mi lugar?"
+   ],
+   "x": [
+    "Puedo pedir más tiempo para algo que me aprieta.",
+    "Puedo levantarme y caminar unos minutos cada hora.",
+    "Puedo comer más fruta y verdura y tomar suficiente agua."
+   ],
+   "z": "cadera"
+  },
+  {
+   "n": "Várices",
+   "a": [
+    "varices",
+    "várices",
+    "venas saltadas",
+    "venas de las piernas",
+    "arañas en las piernas",
+    "piernas cansadas"
+   ],
+   "f": "Sigo de pie en un lugar que ya no me da alegría.",
+   "c": "Las várices son venas de las piernas que se ensancharon porque a la sangre le cuesta subir de regreso al corazón. Las piernas se sienten pesadas, se hinchan o duelen. La lectura simbólica mira las piernas como lo que me lleva por la vida: un trabajo o una relación donde ya no tengo ganas de estar, o demasiada carga y desaliento. Ayuda moverse y subir los pies. Si una pierna se hincha de golpe, duele y se pone caliente, hay que ir de inmediato al médico.",
+   "p": [
+    "¿Dónde sigo por costumbre y ya no por gusto?",
+    "¿Qué carga me pesa más en este momento?",
+    "¿Hacia dónde caminarían mis piernas si pudieran elegir?"
+   ],
+   "x": [
+    "Puedo descansar con los pies en alto cada tarde.",
+    "Puedo repartir una tarea que hago sin ayuda.",
+    "Puedo hacer algo esta semana solo porque me da alegría."
+   ],
+   "z": "huesos"
+  },
+  {
+   "n": "Conjuntivitis / ojo rojo",
+   "a": [
+    "conjuntivitis",
+    "ojo rojo",
+    "ojos rojos",
+    "ojo irritado",
+    "lagañas",
+    "ojos llorosos"
+   ],
+   "f": "Me enoja lo que veo, o me duele haber perdido de vista a alguien.",
+   "c": "Se irrita la telita transparente que cubre el ojo, y el ojo se pone rojo, llora, pica o amanece pegado. Puede ser por un virus, una bacteria o una alergia. La lectura simbólica pregunta qué estoy viendo que me irrita, qué injusticia tengo enfrente o a quién dejé de ver y me hace falta. Hay que lavarse las manos y no compartir toallas. Con dolor fuerte, molestia ante la luz o vista borrosa, lo revisa un médico el mismo día.",
+   "p": [
+    "¿Qué veo todos los días que me enoja?",
+    "¿Qué preferiría no haber visto?",
+    "¿A quién extraño ver?"
+   ],
+   "x": [
+    "Puedo descansar mis ojos de la pantalla y de los pleitos.",
+    "Puedo buscar a la persona que extraño.",
+    "Puedo decir lo que me molesta de lo que veo, con respeto."
+   ],
+   "z": "cara"
+  },
+  {
+   "n": "Próstata inflamada o crecida",
+   "a": [
+    "prostata",
+    "próstata",
+    "prostatitis",
+    "prostata inflamada",
+    "próstata inflamada",
+    "prostata crecida",
+    "próstata crecida",
+    "hiperplasia prostatica",
+    "hiperplasia prostática"
+   ],
+   "f": "Temo que con los años dejé de valer como hombre.",
+   "c": "La próstata es una glándula que rodea el conducto de la orina. Con la edad suele crecer, y entonces el chorro sale débil, se orina a cada rato o cuesta empezar. La lectura simbólica la une a la idea que tengo de mi fuerza y de mi sexualidad: miedo a envejecer, a no rendir o a que ya no me tomen en cuenta. Mi valor no depende de eso. Los chequeos importan, aunque no haya molestias. Si no se puede orinar, es una urgencia.",
+   "p": [
+    "¿Qué creo que pierdo con la edad?",
+    "¿Quién me enseñó lo que debe ser un hombre?",
+    "¿Qué me hace sentir útil hoy?"
+   ],
+   "x": [
+    "Puedo hacer mi chequeo sin seguir aplazándolo.",
+    "Puedo hablar con mi pareja de lo que me preocupa.",
+    "Puedo enseñarle a alguien algo que sé hacer bien."
+   ],
+   "z": "cadera"
+  },
+  {
+   "n": "Miomas / fibromas en la matriz",
+   "a": [
+    "miomas",
+    "mioma",
+    "fibroma",
+    "fibromas",
+    "miomatosis",
+    "tumores en la matriz",
+    "bolitas en la matriz"
+   ],
+   "f": "Guardé ahí un dolor que no pude contar.",
+   "c": "Los miomas son bolitas de músculo que crecen en la matriz. No son cáncer. Muchas mujeres los tienen sin saberlo; otras sangran mucho o sienten peso y dolor. La matriz es la primera casa. La lectura simbólica pregunta por lo que se guardó en ella: una herida con la pareja, un hijo que no llegó, un proyecto que no nació o una culpa callada. Un ginecólogo dice si basta con vigilarlos o si conviene tratarlos. Un sangrado muy abundante se atiende pronto.",
+   "p": [
+    "¿Qué dolor de pareja o de familia nunca conté?",
+    "¿Qué deseo mío se quedó sin nacer?",
+    "¿Qué culpa cargo que no me corresponde?"
+   ],
+   "x": [
+    "Puedo contarle a alguien de confianza lo que guardé.",
+    "Puedo despedirme, con una carta, de lo que no fue.",
+    "Puedo empezar un proyecto pequeño que sea solo mío."
+   ],
+   "z": "cadera"
+  },
+  {
+   "n": "Síndrome premenstrual",
+   "a": [
+    "sindrome premenstrual",
+    "síndrome premenstrual",
+    "spm",
+    "antes de la regla",
+    "cambios de humor antes de la regla",
+    "premenstrual"
+   ],
+   "f": "Cada mes sale lo que el resto del tiempo me aguanto.",
+   "c": "En los días antes de la regla cambian las hormonas, y con ellas pueden venir hinchazón, dolor de cabeza, llanto o enojo. No es exageración ni debilidad. La lectura simbólica propone escuchar esos días: ahí suele salir lo que me aguanté el resto del mes, o lo que aprendí a rechazar de ser mujer. Anotar los síntomas ayuda a conocer mi ciclo. Si la tristeza es muy honda o me impide hacer mi vida, un médico puede ayudar.",
+   "p": [
+    "¿Qué digo esos días que callo los demás?",
+    "¿Qué aprendí de niña sobre la regla?",
+    "¿Qué necesito y espero que adivinen?"
+   ],
+   "x": [
+    "Puedo anotar mi ciclo y planear esos días con menos carga.",
+    "Puedo pedir lo que necesito antes de llegar al límite.",
+    "Puedo tratarme con la paciencia que le tendría a una amiga."
+   ],
+   "z": "cadera"
+  },
+  {
+   "n": "Dolor menstrual / cólicos",
+   "a": [
+    "dolor menstrual",
+    "colicos",
+    "cólicos",
+    "colicos menstruales",
+    "cólicos menstruales",
+    "dismenorrea",
+    "regla dolorosa",
+    "dolor de regla"
+   ],
+   "f": "Peleo con mi cuerpo justo cuando me pide ternura.",
+   "c": "Durante la regla la matriz se aprieta para limpiarse, y eso puede doler en el vientre y en la espalda. La lectura simbólica pregunta cómo me llevo con ser mujer: si en mi casa la regla fue vergüenza, si cargo enojo o culpa, o si hubo una experiencia que me lastimó. No se trata de aguantar. Un dolor que me tumba cada mes no es normal: un ginecólogo debe revisarlo, porque puede haber algo más, como endometriosis.",
+   "p": [
+    "¿Qué me dijeron de la regla cuando llegó?",
+    "¿Con qué parte de mi cuerpo estoy en pleito?",
+    "¿Qué dolor viejo me recuerda este dolor?"
+   ],
+   "x": [
+    "Puedo darme calor en el vientre y bajar el ritmo ese día.",
+    "Puedo hablarle a mi cuerpo con respeto.",
+    "Puedo buscar ayuda profesional si hay una herida de mi historia."
+   ],
+   "z": "cadera"
+  },
+  {
+   "n": "Cálculos renales / piedras en el riñón",
+   "a": [
+    "calculos renales",
+    "cálculos renales",
+    "piedras en el riñon",
+    "piedras en el riñón",
+    "piedras en los riñones",
+    "litiasis renal",
+    "colico renal",
+    "cólico renal",
+    "calculos",
+    "cálculos"
+   ],
+   "f": "Lo que no solté se fue endureciendo.",
+   "c": "Los cálculos son piedritas que se forman en el riñón con sales de la orina. Cuando se mueven dan un dolor muy fuerte, de la espalda hacia la ingle. Influye mucho tomar poca agua. La lectura simbólica usa la imagen de la piedra: miedos y enojos que no salieron a tiempo y se fueron haciendo duros, casi siempre con alguien en particular. Soltar es dejar correr. El dolor necesita atención médica; si además hay fiebre o no se puede orinar, es una urgencia.",
+   "p": [
+    "¿Qué enojo se me hizo piedra?",
+    "¿Con quién sigo en pleito por dentro?",
+    "¿A qué le tengo miedo y no lo digo?"
+   ],
+   "x": [
+    "Puedo tomar agua varias veces al día.",
+    "Puedo escribir ese enojo y romper la hoja.",
+    "Puedo hablar del miedo con alguien que me escuche."
+   ],
+   "z": "cadera"
+  },
+  {
+   "n": "Infección de las vías urinarias / cistitis",
+   "a": [
+    "cistitis",
+    "infeccion urinaria",
+    "infección urinaria",
+    "infeccion de orina",
+    "infección de orina",
+    "infeccion en las vias urinarias",
+    "vias urinarias",
+    "vías urinarias",
+    "ardor al orinar"
+   ],
+   "f": "Alguien pasa mis límites y me aguanto el enojo.",
+   "c": "Es una infección de la vejiga, casi siempre por bacterias. Arde al orinar, dan ganas a cada rato y sale poquito. Es más común en las mujeres. Muchos animales marcan su territorio con la orina, y la lectura simbólica toma esa idea: siento que invaden mi espacio o que no puedo organizarlo, y me trago el fastidio, muchas veces con la pareja. Necesita tratamiento médico. Con fiebre, escalofríos o dolor en la espalda, hay que ir el mismo día.",
+   "p": [
+    "¿Quién pasa mis límites sin preguntar?",
+    "¿Qué me molesta de mi pareja o de mi casa y no digo?",
+    "¿Qué rincón es solo mío?"
+   ],
+   "x": [
+    "Puedo decir un límite con palabras sencillas.",
+    "Puedo arreglar un espacio a mi gusto.",
+    "Puedo tomar agua y no aguantarme las ganas de ir al baño."
+   ],
+   "z": "cadera"
+  },
+  {
+   "n": "Vértigo / mareos",
+   "a": [
+    "vertigo",
+    "vértigo",
+    "mareo",
+    "mareos",
+    "todo me da vueltas",
+    "se me mueve el piso",
+    "perdida de equilibrio",
+    "pérdida de equilibrio"
+   ],
+   "f": "Perdí mi punto de apoyo y todo va demasiado rápido.",
+   "c": "En el vértigo se siente que todo da vueltas aunque el cuerpo esté quieto. Muchas veces viene del oído interno, que es el que cuida el equilibrio. La lectura simbólica pregunta qué se me movió: un cambio muy rápido, una persona que era mi referencia y ya no está, o un futuro que no alcanzo a ver. Ayuda sentarse y fijar la vista en un punto. Si viene con cara chueca, debilidad, dificultad para hablar o un dolor de cabeza muy fuerte, es una urgencia.",
+   "p": [
+    "¿Qué cambio me movió el piso?",
+    "¿Quién era mi punto de apoyo?",
+    "¿Qué del futuro me da miedo mirar?"
+   ],
+   "x": [
+    "Puedo hacer una sola cosa a la vez.",
+    "Puedo poner los pies en el piso y respirar despacio.",
+    "Puedo escribir qué sigue firme en mi vida."
+   ],
+   "z": "cabeza"
+  },
+  {
+   "n": "Alergias",
+   "a": [
+    "alergia",
+    "alergias",
+    "alergico",
+    "alérgico",
+    "alergia a la comida",
+    "alergia al polvo",
+    "alergia a los animales",
+    "reaccion alergica",
+    "reacción alérgica"
+   ],
+   "f": "Mi cuerpo se defiende de algo que le recuerda un mal momento.",
+   "c": "En una alergia las defensas reaccionan contra algo que para otros es inofensivo, como el polvo, el polen o un alimento. La lectura simbólica pregunta qué estaba pasando la primera vez: el cuerpo pudo unir esa sustancia con un momento difícil y desde entonces se pone en guardia. También pregunta ante quién siento que pierdo mi fuerza. Nunca hay que probar a la fuerza lo que da alergia. Si se hincha la cara o la garganta, o falta el aire, es una urgencia.",
+   "p": [
+    "¿Qué vivía cuando apareció por primera vez?",
+    "¿Qué persona o situación me pone a la defensiva?",
+    "¿De qué me sigo protegiendo aunque ya pasó?"
+   ],
+   "x": [
+    "Puedo escribir cuándo empezó y qué pasaba en mi vida.",
+    "Puedo poner distancia de lo que me hace daño, sin culpa.",
+    "Puedo decirme «eso ya pasó, hoy estoy a salvo»."
+   ],
+   "z": "todo"
+  },
+  {
+   "n": "Estrés",
+   "a": [
+    "estres",
+    "estrés",
+    "agotamiento",
+    "burnout",
+    "mucha presion",
+    "mucha presión",
+    "estoy al limite",
+    "tension nerviosa",
+    "tensión nerviosa"
+   ],
+   "f": "Todo depende de mí y ya no puedo más.",
+   "c": "El estrés es la respuesta del cuerpo cuando le piden más de lo que puede dar: tensa los músculos, acelera el corazón y quita el sueño. Un poco ayuda a reaccionar; demasiado tiempo, desgasta. La lectura simbólica pregunta quién pide tanto: el trabajo, la familia o mi propia exigencia de hacerlo todo bien. No siempre puedo cambiar lo que pasa, pero sí lo que cargo. Si no descanso, no como bien o siento que no puedo más, es buen momento para pedir ayuda profesional.",
+   "p": [
+    "¿Qué cargo que podría hacer otra persona?",
+    "¿A quién temo fallarle?",
+    "¿Qué pasaría si hoy hago solo lo necesario?"
+   ],
+   "x": [
+    "Puedo quitar una cosa de mi lista de hoy.",
+    "Puedo hacer tres respiraciones lentas antes de contestar.",
+    "Puedo dormir a la misma hora esta semana."
+   ],
+   "z": "cabeza"
+  },
+  {
+   "n": "Ataques de pánico",
+   "a": [
+    "ataque de panico",
+    "ataque de pánico",
+    "ataques de panico",
+    "ataques de pánico",
+    "panico",
+    "pánico",
+    "crisis de angustia",
+    "crisis de panico",
+    "crisis de pánico",
+    "siento que me muero"
+   ],
+   "f": "Mi cuerpo grita peligro aunque no haya nada enfrente.",
+   "c": "Es un miedo muy intenso que llega de golpe: el corazón se acelera, falta el aire, tiemblan las manos y se siente que algo terrible va a pasar. Asusta mucho, pero sube y baja en unos minutos. La lectura simbólica lo ve como una alarma: algo que me rebasa, miedo a perder el control o una pena que no tuvo espacio. No es debilidad y tiene tratamiento. La primera vez, o si hay dolor de pecho, lo correcto es que un médico lo revise para descartar otra causa.",
+   "p": [
+    "¿Qué estaba pasando en mi vida cuando llegó el primero?",
+    "¿Qué siento que se me sale de las manos?",
+    "¿Qué miedo nunca he dicho en voz alta?"
+   ],
+   "x": [
+    "Puedo soltar el aire despacio y nombrar cinco cosas que veo.",
+    "Puedo decirme «es una alarma, va a pasar».",
+    "Puedo contárselo a alguien y buscar a un profesional."
+   ],
+   "z": "cabeza"
+  },
+  {
+   "n": "Caída del cabello / calvicie",
+   "a": [
+    "caida del cabello",
+    "caída del cabello",
+    "se me cae el cabello",
+    "se me cae el pelo",
+    "caida del pelo",
+    "caída del pelo",
+    "alopecia",
+    "alopecia areata",
+    "calvicie"
+   ],
+   "f": "Me esforcé en controlarlo todo y perdí mi protección.",
+   "c": "Es normal perder algo de cabello cada día. Cuando se cae de más puede ser por herencia, hormonas, falta de hierro, un parto, una medicina o una temporada de mucha tensión. El cabello cubre y protege la cabeza. La lectura simbólica pregunta por el miedo y por el esfuerzo de controlarlo todo, o por la pérdida de alguien que me cuidaba. También puede tocar cómo me veo. Un dermatólogo puede encontrar la causa, y muchas veces vuelve a crecer.",
+   "p": [
+    "¿Qué intento controlar a toda costa?",
+    "¿Quién me protegía y ya no está?",
+    "¿Cuánto de mi valor pongo en cómo me veo?"
+   ],
+   "x": [
+    "Puedo dejar que algo pequeño salga como salga.",
+    "Puedo recordar a quien me cuidó y agradecerle.",
+    "Puedo mirarme al espejo y reconocer algo que no depende de mi cabello."
+   ],
+   "z": "cabeza"
   }
  ],
  "tradiciones": []
